@@ -80,7 +80,7 @@ const orgLd = {
   priceRange: "$$",
   address: {
     "@type": "PostalAddress",
-    streetAddress: `${contact.addressLine1.replace(/,\s*$/, "")}`,
+    streetAddress: `${contact.addressLine1.replace(/,\\s*$/, "")}`,
     addressLocality: "Lahore",
     addressRegion: "Punjab",
     addressCountry: "PK",
@@ -98,6 +98,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${jetbrainsMono.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
+        <meta
+          name="business-profile-verification"
+          content="DSmIMlV92S9mjdw8EwnKfjOFYyozAqwl3iUKalyaiUw"
+        />
         <script
           dangerouslySetInnerHTML={{
             __html:
